@@ -1,0 +1,6 @@
+2026-12-01 22:54:28,401 INFO Converted Kaltungo_Health_Facilities_raw.csv: 107 points
+2026-12-01 22:54:28,409 ERROR Failed on Kaltungo_HF.csv: Missing columns: ['latitude']
+2026-12-01 22:54:28,421 INFO Finished 2 files in 0.2 seconds
+2026-12-01 22:57:25,053 INFO Converted Kaltungo_Health_Facilities_raw.csv: 107 points
+2026-12-01 22:57:25,119 INFO Converted Kaltungo_HF.csv: 107 points
+2026-12-01 22:57:25,125 INFO Finished 2 files in 0.3 seconds
