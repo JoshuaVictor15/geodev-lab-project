@@ -20,7 +20,7 @@ uv run Month_3/Week_13/script.py
 ```
 
 ## What went wrong and how I fixed it
-- The second CSV broke because of the column holding the Latitude coordinate was named `LT` pushing a ValueError. I fixed that by standardising the Latitude column with the right label as `latitude` in the code.
+- The second CSV broke because of the column holding the Latitude coordinate was named `LT` pushing a ValueError `Missing columns: ['latitude']`. I fixed that by standardising the Latitude column with the right label as `latitude` in the code.
 
 - Log Info: 2026-12-01 22:54:28,401 INFO Converted Kaltungo_Health_Facilities_raw.csv: 107 points
 2026-12-01 22:54:28,409 ERROR Failed on Kaltungo_HF.csv: Missing columns: ['latitude']
