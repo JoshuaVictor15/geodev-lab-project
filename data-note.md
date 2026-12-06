@@ -20,4 +20,4 @@
 >The SRTM GL1 Global 30m was downloaded from `Open-Topography`. Reason: USGS was experiencing a downtime at the time of download.
 
 **Status:** Complete.
->Check [Week 3](data-preparation.md) Reprojection and quality checks
+>Check [Week 3](data-preparation.md) Reprojection and quality checks.
