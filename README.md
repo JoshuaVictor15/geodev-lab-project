@@ -24,6 +24,10 @@ Capstone insight: Structured function design turns raw Month 1 spatial data into
 - [x] [Week 11](Month_3/Week_11/): Week 11: CRS and spatial operations. Reprojected to EPSG:32632 and measured [Facility count](Month_3/Week_11/my_count.py) and [Kaltungo LGA](Month_3/Week_11/my_crs.py) area in km2. Limitation: Facility count only counts the number of health facilites in each ward but do not give details about there quality of service.
 - [x] [Week 12](Month_3/Week_12/): Rasters. Computed [NDVI](Month_3/Week_12/my_map.png) for Kaltungo LGA and summarised [DEM](Month_3/Week_12/my_zonal.py) mean per polygon (ward boundary).
 - [x] [Week 13](Month_3/Week_13/): Batch processing. [my_batch.py](Month_3/Week_13/my_batch.py) CSV to GeoPackage point conversion for every file in a folder and logs each run.
+- [x] [Week 14](Month_3/Week_14/): Pipeline. One command builds ward-level health facility accessibility, population, elevation, and NDVI indicators for Kaltungo LGA, Gombe State.
+
+### Month 3 Reflection
+The idea that finally clicked for me this month was **processing and automation**, especially how a pipeline can automate everything from raw data processing to the final map with just one command. What is still fuzzy is my ability to rewrite the entire code independently without referring to previous scripts or learning materials. **My pipeline revealed that healthcare accessibility varies across Kaltungo LGA, with Yiri Ward having the poorest geographical access, as 52.5% of its land area lies beyond 5 km from a health facility.**
 
 
 Built over twelve months with Geodev Lab Africa, cohort one. See [project-brief.md](project-brief.md) for the full brief.
