@@ -40,6 +40,6 @@ uv run Month_3/Week_12/script.py
 
 | S/N| Product Name| Scene/Tile Name | Date | Cloud Cover |
 |---|---|---|---|---|
-|1 | Landsat 9 OLI-2/TIRS-2 Collection 2 Level-2 | LC09_L2SP_186053_20260125_20260126_02_T1 | 25/01/2026 | 0.10% |
-|2| Shuttle Radar Topography Mission (SRTM GL1) Global 30m | SRTMGL1| 02/11/2000 (Publication date) | N/A |
+|1 | Landsat 9 OLI-2/TIRS-2 Collection 2 Level-2 | [LC09_L2SP_186053_20260125_20260126_02_T1](https://earthexplorer.usgs.gov/scene/metadata/full/5e83d14f2fc39685/LC91860532026025LGN01/) | 25/01/2026 | 0.10% |
+|2| Shuttle Radar Topography Mission (SRTM GL1) Global 30m | [SRTMGL1](https://portal.opentopography.org/rasterOutput?jobId=rt1795550930496)| 02/11/2000 (Publication date) | N/A |
 >The SRTM GL1 Global 30m was downloaded from `Open-Topography`. Reason: USGS was experiencing a downtime at the time of download.
